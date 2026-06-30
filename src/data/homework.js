@@ -1,0 +1,17 @@
+export const homework = [
+  { id: 1, title: 'Fraction Addition Practice', subject: 'Fractions', description: 'Complete exercises 1-20 on adding fractions with unlike denominators.', dueDate: '2026-07-05', status: 'Pending', priority: 'High', totalProblems: 20, completedProblems: 0 },
+  { id: 2, title: 'Geometry: Area of Triangles', subject: 'Geometry', description: 'Find the area of 15 different triangles using the base × height formula.', dueDate: '2026-07-03', status: 'In Progress', priority: 'Medium', totalProblems: 15, completedProblems: 8 },
+  { id: 3, title: 'Multiplication Speed Drill', subject: 'Arithmetic', description: 'Complete the timed multiplication drills (tables 7-12) in under 3 minutes.', dueDate: '2026-07-01', status: 'Completed', priority: 'Low', totalProblems: 50, completedProblems: 50 },
+  { id: 4, title: 'Algebra: Solving for X', subject: 'Algebra', description: 'Solve 25 linear equations and show all work for each step.', dueDate: '2026-07-08', status: 'Pending', priority: 'High', totalProblems: 25, completedProblems: 0 },
+  { id: 5, title: 'Data Analysis Project', subject: 'Statistics', description: 'Create bar graphs and pie charts from the provided survey data set.', dueDate: '2026-07-10', status: 'Pending', priority: 'Medium', totalProblems: 5, completedProblems: 0 },
+  { id: 6, title: 'Decimal Division Worksheet', subject: 'Decimals', description: 'Divide decimals by whole numbers and by other decimals (10 problems each).', dueDate: '2026-06-30', status: 'Overdue', priority: 'High', totalProblems: 20, completedProblems: 5 },
+  { id: 7, title: 'Word Problems: Mixed Review', subject: 'Problem Solving', description: 'Solve multi-step word problems involving fractions, decimals, and percentages.', dueDate: '2026-07-07', status: 'In Progress', priority: 'High', totalProblems: 12, completedProblems: 4 },
+  { id: 8, title: 'Coordinate Plane Plotting', subject: 'Geometry', description: 'Plot 20 ordered pairs and connect them to reveal hidden shapes.', dueDate: '2026-07-04', status: 'Pending', priority: 'Low', totalProblems: 20, completedProblems: 0 },
+  { id: 9, title: 'Percentage Word Problems', subject: 'Percentages', description: 'Calculate discounts, taxes, and tips in real-world scenarios.', dueDate: '2026-07-02', status: 'Completed', priority: 'Medium', totalProblems: 15, completedProblems: 15 },
+  { id: 10, title: 'Exponents & Scientific Notation', subject: 'Algebra', description: 'Simplify expressions with exponents and convert to/from scientific notation.', dueDate: '2026-07-12', status: 'Pending', priority: 'Medium', totalProblems: 18, completedProblems: 0 },
+  { id: 11, title: 'Ratio Tables & Proportions', subject: 'Ratios', description: 'Complete ratio tables and solve proportion problems using cross multiplication.', dueDate: '2026-07-06', status: 'In Progress', priority: 'Medium', totalProblems: 16, completedProblems: 10 },
+  { id: 12, title: 'Order of Operations Challenge', subject: 'Arithmetic', description: 'Evaluate complex expressions using PEMDAS/BODMAS rules correctly.', dueDate: '2026-07-01', status: 'Completed', priority: 'Low', totalProblems: 30, completedProblems: 30 },
+];
+
+export const subjects = ['All Subjects', 'Arithmetic', 'Fractions', 'Decimals', 'Geometry', 'Algebra', 'Statistics', 'Problem Solving', 'Percentages', 'Ratios'];
+export const statuses = ['All Status', 'Pending', 'In Progress', 'Completed', 'Overdue'];
